@@ -1,0 +1,10 @@
+/* Preview pairs share one frame; case studies retain full screenshot heights. */
+.party-preview{display:grid!important;grid-template-columns:1.45fr 1fr;gap:4px;overflow:hidden;background:#d8e7e6;aspect-ratio:16/10;padding:0!important}
+.party-preview img{display:block!important;width:100%!important;height:100%!important;min-width:0;min-height:0;aspect-ratio:auto!important;object-fit:cover!important;object-position:top!important;border-radius:0!important}
+.party-preview img:last-child{object-position:center!important}
+.party-full{margin:32px 0 0}
+.party-full img{display:block;width:100%;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;cursor:zoom-in}
+.party-full figcaption{margin-top:12px;font-size:13px;color:#8c969b}
+.party-game-full{max-width:560px;margin-inline:auto}
+.portfolio-page .party-full{padding:0;border:0;background:transparent;overflow:visible}
+.portfolio-page .party-full figcaption{color:var(--muted)}
